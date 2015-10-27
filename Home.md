@@ -6,6 +6,8 @@ But now I've got a problem, that I still haven't figured out how to solve in any
 
 In other news of the day, I realized that interval workouts are going to be an absolute *nightmare* to model (and are therefore relegated to version 2.0), I made a user flow for the MVP, and started a list of other 2.0ish ideas/features. (Mini-project for soon: make that list be a page on here, and link to it.)
 
+For now, though, it's almost 1:30, and I'm going to bed.
+
 ***
 
 For the record, here's the current version of the data model:
