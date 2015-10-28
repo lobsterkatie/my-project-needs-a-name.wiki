@@ -14,6 +14,8 @@ However. If there is an afterlife (something I can't bring myself to believe in,
 
 Spent the morning and early afternoon working on wireframes. Joel's right - it's slower on the computer, even if the output looks really nice. I finally got sick of it after I did the homepage, profile page/dashboard, and the templating modal. Gotta say, though, I kinda like how they're turning out, however uncreative. To me, at least for the moment, the getting-me-excited-about-making-this is justifying the extra time it took to make them. Not sure if I'll make many more (maybe when I need a break from coding), but it's been helpful to be forced to really think about what goes where and exactly what elements need to be on the page.
 
+![Dashboard wireframe](https://drive.google.com/uc?id=0ByIfappGbi6ic0h3V0U3QTZsTUk)
+
 I also had a really helpful meeting with Kai, who helped me think though some of the tougher pieces of my data model. The one big lingering question (how to have conditional foreign keys, that is, to have a field which specifies to which table the foreign key in another field refers) isn't totally solved (insofar as it's not actually solved at all), but we did find a page which seems to say it's possible and which purports to explain how. (Project for tomorrow: read it carefully and see if it makes sense, and then try to implement it.)
 
 Other things we figured out:
