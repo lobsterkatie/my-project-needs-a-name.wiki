@@ -19,3 +19,5 @@ Object attributes in Python: These turn out to be gettable in dictionary form by
 So after all that, I still have a whole bunch of questions, and my model.py file is nowhere near done. Tomorrow? I'm starting to get a little worried about time...
 
 Speaking of which, it's two in the morning, and we've got Career Breakfast in the morning. It never ends!!!
+
+[No, it doesn't.](https://github.com/lobsterkatie/my-project-needs-a-name/wiki/Day-4)
