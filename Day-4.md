@@ -1,0 +1,7 @@
+Day 4
+
+Another day, another feature pushed to 2.0. This is what it's like, I guess? I spent the first part of the morning working on getting the many-to-many relationship from a single table to itself working (I think I got it to work -- I never did get to test it), before Meggie (probably correctly) pointed out that this whole who's-following-whom business was taking forever and wasn't *really* necessary for an MVP. So, off to 2.0 it went.
+
+Fast forward to the afternoon, which found me struggling to make sense of subclassed tables and how they (along with my three-level hierarchy of workouts, pieces, and splits) affected the relationships between my tables, and more specifically, how to implement all those relationships. I found myself needing to do filtered backrefs, backrefs which ideally would make more than one jump, backrefs which I wanted to be unions, and so on and so forth, and I had no real idea how to do any of it. I was also doing a fairly effective job of tying my brain into not just *a* knot, but what felt like *many* knots.
+
+But along came Leslie, who spent 45 minutes (at least) enthusiastically diving into my data model and working through everything with me. The long and short of it is: now I have a simpler data model. I'm giving up controlling from within the database, for instance, things like the fact that distance-based piece templates *must* have a distance specified (and *can't* have a time specified), the fact that 
