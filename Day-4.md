@@ -9,3 +9,5 @@ But along came Leslie, who spent 45 minutes (at least) enthusiastically diving i
 BUT: the good news is, with my new simplified data model, I'm now *almost* done with my model.py file. Finally! Or... almost finally!
 
 Now to find a way to organizedly keep track of all the tabs I have open with information on how to do stuff I'm now not doing until later.
+
+[Almost the end of the week...](https://github.com/lobsterkatie/my-project-needs-a-name/wiki/Day-5)
