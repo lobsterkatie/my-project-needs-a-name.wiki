@@ -1,0 +1,5 @@
+## Day 6
+
+Let's start with the fact that this was *supposed* to be day 8... but it turns out it's really hard to get work done at home. There are dogs, and things to do around the house, and people to see (Halloween party at Kevin and Drew's on Saturday night, Maggi over for dinner on Sunday), my dad is fun to hang out with and therefore distracting, and most of all, my bed is there and jeez, did I seem to need a lot of sleep this weekend! So not a whole lot got done, and now I know: go to Starbucks, or come here to Hackbright, or *something*. But hanging out at home doesn't seem like it's going to work very well for weekend work.
+
+In any case, I came in today thinking, 'Oh, no problem, I'll totally get my user registration form done today, along with my login/logout routes, and maybe some of my dashboard/profile page!' Yeah. Right. Why is everything so slow??? I mean, I know, Rome wasn't built in a day, but good *god* is this going slowly. However, I'm trying to look on the bright side, which is that I did learn a bunch today. Leslie drew me both times, which was 
