@@ -14,4 +14,4 @@ Postgres: I got to play around with this a little more today, including download
 
 ***
 
-<b name="f1" style="size:75%">\[1\]</b> Hey, I just realized that 'rejuvenate' literally means 'to make young again,' from the same root as 'juvenile' and the line 'juvenes dum sumus' in *Gaudeamus Igitur*! [↩](#a1)
+<small><b name="f1">\[1\]</b></small> Hey, I just realized that 'rejuvenate' literally means 'to make young again,' from the same root as 'juvenile' and the line 'juvenes dum sumus' in *Gaudeamus Igitur*! [↩](#a1)
