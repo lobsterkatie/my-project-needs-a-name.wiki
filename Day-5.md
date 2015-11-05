@@ -1,4 +1,4 @@
-## Day 5
+## Friday, Already?
 
 Well, *that* took long enough. But it's finally done! I have a database! With tables and everything!
 
