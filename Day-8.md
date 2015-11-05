@@ -1,0 +1,15 @@
+## 24 Hours and Counting
+
+Every day at scrum, Meggie asks for our blockers, and I say, "Time and sleepiness," but I guess today I should have said, "Time and sleeplessness." Did okay for not having slept at all last night. Definitely have to both go home and sleep at some point tonight...
+
+A big chunk of today was taken up with the Twilio field trip. I'm not super interested in the technology, and found myself really wishing I could have spent the time on the project, but it *was* cool to hear from the the Hackbright alums who work there about post-HB life. And then this morning Wendy talked to us at Career Breakfast about the overall schedule for the rest of HB, job-search-wise... It's a good reminder that even though right now I'm totally and completely immersed in this project, there will be a time afterwards, when I'm not, and have to think about other things, like employment. Yikes! Maybe better to just stress about my project for the moment.
+
+On that topic, things I did/learned about today:
+
+Postgres scripting: Joel managed to squeeze me into his schedule after all, to give me a quick primer and how and where to right functions that live in the database, which was super helpful, because I'd really had no idea where to start. He did go really fast, though, because we were trying to get it done before it was time to leave for the field trip. Fortunately, he was showing me on my computer, not his, so I was able to copy everything he did in the psql terminal into a big text file, which I'll look at again and more closely tomorrow before I dive into trying to do it myself. Looks doable, though, so I'm excited to start playing around with it.
+
+The damned navbar buttons: After a bunch of tinkering, I *finally* got my navbar buttons to reliably change to the appropriate things when you log in and log out. I'm not sure if it's the *most* elegant solution, but what I eventually came to was to let Jinja and jQuery work together, the former handling page-loads and the latter swapping the buttons in between page switches (when the user logs in but stays on the same page, for instance). Originally, I'd had Jinja controlling which buttons where in the navbar based on logged-in status, but I realized that that calculation only happens once, when the page is first returned from the server, so I needed jQuery. And I suppose that I could have had JQuery handle the whole thing, by putting an event-listener on page-load (you can do that... right? I'll bet you can do that) as well as on the submit buttons for login and logout, but a) that's only now occurring to me (I was stuck on the Jinja idea, I guess), and b) I'd have to figure out to listen for pageload, which is interesting and probably good to know, but which kind of question is half the reason I'm being so slow (I want to learn *everything* (all the things! :-) )). 
+
+then when I wanted jQuery to swap them
+
+Basically, I tried to play to each language's strength: Jinja controls what's actually *in* the DOM, writ large
