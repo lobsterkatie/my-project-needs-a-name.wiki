@@ -1,4 +1,4 @@
-## Day 4
+## Maybe I Should Make a 3.0 List
 
 Another day, another feature pushed to 2.0. This is what it's like, I guess? I spent the first part of the morning working on getting the many-to-many relationship from a single table to itself working (I think I got it to work -- I never did get to test it), before Meggie (probably correctly) pointed out that this whole who's-following-whom business was taking forever and wasn't *really* necessary for an MVP. So, off to 2.0 it went.
 
