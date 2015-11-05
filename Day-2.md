@@ -1,4 +1,4 @@
-## Day 2
+## Real Life Distracts From Coding
 
 Today was hard, for reasons having nothing to do with coding. A year ago today, I was on a plane from ATL to SFO when my mother died. I knew she would; that's why I was flying home. I just didn't know it'd happen before I got there. Would it have mattered if she'd held out a few more hours? Did she die on purpose before I arrived, to spare her dignity and my feelings? I'll never know.
 
