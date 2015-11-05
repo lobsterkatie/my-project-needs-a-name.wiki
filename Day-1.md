@@ -1,4 +1,4 @@
-## Day 1:
+## And so it begins...
 
 I'd already worked some on my data model, but it needed refinement, and I hadn't added anything about templating or 'friends' yet, so that was task #1. I talked with Meggie for a long time, and she suggested separating *what* was done (the workout 'assignment'/template) from *how* it was done (the workout 'results'/data). She also suggested subclassing an abstract piece template class, to account for the differences (but mostly similarities) between distance-based pieces and time-based pieces. I figured out a) only the concrete classes show up as tables, and b) that actually piece templates and workout templates are in a many-to-many relationship (not a many-to-one relationship, as you might reuse a piece in a number of different workouts). Many-to-many -- that means an association table! 
 
