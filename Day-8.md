@@ -15,3 +15,4 @@ Anyway, when I first pulled in jQuery, I realized I had a problem because Jinja 
 So what I ended up doing was putting all four buttons in original DOM, each with a visibility flag (`display:inline` or `display:none` -- for some reason `hidden` didn't work on the buttons themselves (`<li>`'s) even though it worked fine on `<span>`'s and `<div>`'s holding the buttons... but then the buttons didn't line up correctly, so I went back to using the `<li>`'s themselves), and letting Jinja set the initial value, using `{% if ... %}` and the `{% set`*`variable`*`%}`*`[actual HTML]`*`{% endset %}` syntax I discovered in the docs. Like I said, maybe not the *most* clean way to do it, but it works!
 
 Client-side hashing of passwords: 
+Random note about Numeric (psql rounds if too many decimals; what if too many digits?)
