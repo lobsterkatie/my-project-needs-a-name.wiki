@@ -1,4 +1,4 @@
-## Day 3
+## Things Are Progressing... Slowly...
 
 I didn't get as much done today as I'd hoped. Lots of little distractions and a few bigger timeouts from coding (meeting with Wendy, having dinner with Dad and Marilyn) will do that, I guess, but I'm still feeling a little discouraged with my progress, or lack thereof. My data model turns out to be a much bigger thing-that-needs-dealing-with-and-figuring-out than I thought, even once I saw it on paper: not only is there the polymorphic foreign key issue, but I'm struggling to figure out how to do relationships when the many-to-many relates a table to itself, fighting with unicode, and generally taking a long time learning different data types, remembering how to do composite unique constraints, writing functions to deal with time intervals, looping over object attributes, and madly googling every time I have to figure one of these things out.
 
